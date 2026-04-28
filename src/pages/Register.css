@@ -1,0 +1,48 @@
+.register-container {
+    height: 100vh;
+    background: url("../assets/583349-annapurna-massif.jpg") no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Same style as login */
+.register-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.register-box input {
+    width: 260px;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: none;
+
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.register-box button {
+    width: 260px;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: none;
+
+    background: #22c55e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-box p {
+    color: white;
+}
+
+.register-box span {
+    color: #00f;
+    cursor: pointer;
+}

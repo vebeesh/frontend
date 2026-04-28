@@ -1,0 +1,51 @@
+.login-container {
+    height: 100vh;
+    background: url("../assets/img.png") no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🔥 NO CARD – just clean box */
+.login-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Inputs */
+.login-box input {
+    width: 260px;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: none;
+
+    background: rgba(255, 255, 255, 0.7);
+}
+
+/* Button */
+.login-box button {
+    width: 260px;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: none;
+
+    background: #ff0055;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Register link */
+.login-box p {
+    color: white;
+}
+
+.login-box span {
+    color: #00f;
+    cursor: pointer;
+}
